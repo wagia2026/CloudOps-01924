@@ -1,0 +1,67 @@
+Chromium 151.0.7922.34
+
+> cloudops-data@2.1.0 dev
+> npm run stage && vite --host 127.0.0.1 --port 5241 --strictPort
+
+
+> cloudops-data@2.1.0 stage
+> npm run validate:data && npm run validate:service-data && node scripts/stage-assets.ts
+
+
+> cloudops-data@2.1.0 validate:data
+> node scripts/validate-data.ts
+
+PASS: byte hashes, contracts, 24 servers, 6912 samples, actions, full alert replay, S01-S11
+
+> cloudops-data@2.1.0 validate:service-data
+> node scripts/validate-service-data.ts
+
+all 20000/170 0.85%
+ledger 2500/55 2.20%
+PASS: schema, byte hashes, 3 x 288 UTC buckets, public reconciliation, idle, distinct peaks, event integrity and window distinction
+
+  VITE v7.3.8  ready in 566 ms
+
+  ➜  Local:   http://127.0.0.1:5241/
+375 history overflow []
+public totals and rates PASS
+375 ledger24 overflow []
+375 detail overflow []
+375 gateway6 overflow []
+375 queue1 overflow []
+375 invalid overflow []
+375 empty overflow []
+375 idle overflow []
+375 overview overflow []
+375 performance overflow []
+375 servers overflow []
+375 server-detail overflow []
+375 alerts overflow []
+375 ack overflow []
+375 persist overflow []
+375 paused overflow []
+375 recovered overflow []
+375 load-failure overflow []
+375 service-error overflow []
+375 operations PASS
+1280 history overflow []
+public totals and rates PASS
+1280 ledger24 overflow []
+1280 detail overflow []
+1280 gateway6 overflow []
+1280 queue1 overflow []
+1280 invalid overflow []
+1280 empty overflow []
+1280 idle overflow []
+1280 overview overflow []
+1280 performance overflow []
+1280 servers overflow []
+1280 server-detail overflow []
+1280 alerts overflow []
+1280 ack overflow []
+1280 persist overflow []
+1280 paused overflow []
+1280 recovered overflow []
+1280 load-failure overflow []
+1280 service-error overflow []
+1280 operations PASS

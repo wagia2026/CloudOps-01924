@@ -1,0 +1,1 @@
+[{"id":"gateway","name":"网关","description":"接收模拟业务请求并转发至内部处理单元。"},{"id":"ledger","name":"账本","description":"记录虚构交易的记账请求和处理结果。"},{"id":"queue","name":"队列","description":"分批处理异步任务，空闲周期可暂停投递。"}]

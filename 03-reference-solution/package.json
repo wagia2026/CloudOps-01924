@@ -1,0 +1,47 @@
+{
+  "name": "cloudops-data",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.15.0",
+    "npm": "11.12.1"
+  },
+  "scripts": {
+    "generate:data": "node scripts/generate-data.ts",
+    "validate:data": "node scripts/validate-data.ts",
+    "typecheck": "tsc --noEmit",
+    "stage": "npm run validate:data && npm run validate:service-data && node scripts/stage-assets.ts",
+    "dev": "npm run stage && vite --host 127.0.0.1",
+    "build": "npm run stage && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "lint": "eslint src tests scripts",
+    "check:deps": "node scripts/check.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "generate:service-data": "node scripts/generate-service-data.ts",
+    "validate:service-data": "node scripts/validate-service-data.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "24.10.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "prettier": "3.10.3",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  },
+  "dependencies": {
+    "decimal.js": "10.6.0",
+    "echarts": "6.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  }
+}

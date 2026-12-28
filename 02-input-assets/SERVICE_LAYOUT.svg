@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="1100" viewBox="0 0 1760 1100" role="img" aria-labelledby="title"><title id="title">服务故障回溯 · 原创布局草图</title><style>text{font-family:Microsoft YaHei, PingFang SC, sans-serif;fill:#E8EDF4}.hint{fill:#a7b5c7}.blue{fill:#b3d9d9}</style>
+<rect x="0" y="0" width="1760" height="1100" rx="10" fill="#101318" stroke="#384352"/>
+<text x="34" y="51" font-size="28" class="">CloudOps    /    服务故障回溯</text>
+<text x="34" y="88" font-size="17" class="blue">#01924      ·      输入草图     /     非成品截图     /     仅标示信息位置，无模拟统计值</text>
+<text x="34" y="142" font-size="18" class="blue">01   桌面   /   1280 px</text>
+<rect x="34" y="165" width="1280" height="835" rx="10" fill="#131820" stroke="#384352"/>
+<text x="52" y="208" font-size="21" class="">服务故障回溯</text>
+<text x="222" y="208" font-size="14" class="hint">历史 · UTC</text>
+<text x="810" y="208" font-size="16" class="hint">运维总览          性能监控          服务器管理          告警中心</text>
+<rect x="52" y="232" width="1244" height="98" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="66" y="262" font-size="14" class="">全部服务   ▾       1h     6h     24h     自定义</text>
+<text x="66" y="302" font-size="14" class="hint">起始 UTC    →    结束 UTC     /    5 分钟对齐</text>
+<text x="1132" y="286" font-size="15" class="blue">清除筛选</text>
+<rect x="52.0" y="350" width="406.6666666666667" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="64.0" y="378" font-size="15" class="hint">请求量</text>
+<text x="64.0" y="413" font-size="20" class="">— 次</text>
+<rect x="470.6666666666667" y="350" width="406.6666666666667" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="482.6666666666667" y="378" font-size="15" class="hint">失败量</text>
+<text x="482.6666666666667" y="413" font-size="20" class="">— 次</text>
+<rect x="889.3333333333334" y="350" width="406.6666666666667" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="901.3333333333334" y="378" font-size="15" class="hint">错误率</text>
+<text x="901.3333333333334" y="413" font-size="20" class="">— %</text>
+<rect x="52" y="456" width="1244" height="260" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="66" y="486" font-size="16" class="">五分钟趋势</text>
+<text x="66" y="518" font-size="13" class="hint">请求 / 次</text>
+<path d="M147 518H1280" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="66" y="573" font-size="13" class="hint">失败 / 次</text>
+<path d="M147 573H1280" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="66" y="628" font-size="13" class="hint">错误率 / %</text>
+<path d="M147 628H1280" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="66" y="694" font-size="13" class="blue">桶结束时间 UTC    ·    悬停查看同桶明细</text>
+<rect x="52" y="734" width="1244" height="246" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="66" y="766" font-size="17" class="">关联告警</text>
+<text x="66" y="803" font-size="15" class="hint">服务                    发生时间 UTC                       等级                  标题                                                 详情</text>
+<text x="66" y="842" font-size="14" class="blue">告警点事件按发生时间倒序排列，选择记录后在侧栏查看原始字段。</text>
+<text x="66" y="882" font-size="14" class="hint">空窗口显示暂无数据，可清除筛选。</text>
+<text x="1350" y="142" font-size="18" class="blue">02   窄屏   /   375 px</text>
+<rect x="1350" y="165" width="375" height="835" rx="10" fill="#131820" stroke="#384352"/>
+<text x="1368" y="208" font-size="21" class="">服务故障回溯</text>
+<text x="1538" y="208" font-size="14" class="hint">历史 · UTC</text>
+<rect x="1368" y="232" width="339" height="144" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1382" y="262" font-size="14" class="">全部服务   ▾       1h     6h     24h     自定义</text>
+<text x="1382" y="302" font-size="14" class="hint">起始 UTC    →    结束 UTC     /    5 分钟对齐</text>
+<text x="1382" y="346" font-size="15" class="blue">清除筛选</text>
+<rect x="1368.0" y="392" width="105.0" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1380.0" y="420" font-size="15" class="hint">请求量</text>
+<text x="1380.0" y="455" font-size="20" class="">— 次</text>
+<rect x="1485.0" y="392" width="105.0" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1497.0" y="420" font-size="15" class="hint">失败量</text>
+<text x="1497.0" y="455" font-size="20" class="">— 次</text>
+<rect x="1602.0" y="392" width="105.0" height="88" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1614.0" y="420" font-size="15" class="hint">错误率</text>
+<text x="1614.0" y="455" font-size="20" class="">— %</text>
+<rect x="1368" y="498" width="339" height="210" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1382" y="528" font-size="16" class="">五分钟趋势</text>
+<text x="1382" y="560" font-size="13" class="hint">请求 / 次</text>
+<path d="M1463 560H1691" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="1382" y="602" font-size="13" class="hint">失败 / 次</text>
+<path d="M1463 602H1691" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="1382" y="644" font-size="13" class="hint">错误率 / %</text>
+<path d="M1463 644H1691" stroke="#52627a" stroke-dasharray="5 6"/>
+<text x="1382" y="693" font-size="13" class="blue">桶结束时间 UTC    ·    悬停查看同桶明细</text>
+<rect x="1368" y="724" width="339" height="256" rx="10" fill="#181d25" stroke="#384352"/>
+<text x="1382" y="756" font-size="17" class="">关联告警</text>
+<text x="1382" y="793" font-size="15" class="hint">服务   时间   等级   标题   详情 →</text>
+<text x="1382" y="832" font-size="14" class="blue">表内横向滚动 · 详情覆盖层</text>
+<text x="1382" y="872" font-size="14" class="hint">空窗口显示暂无数据，可清除筛选。</text>
+<text x="34" y="1053" font-size="17" class="blue">同一服务与窗口驱动卡片、趋势和告警。零请求时比例显示 N/A，缺桶断线。设备模拟时钟独立。</text>
+</svg>
