@@ -1,2 +1,3 @@
+* -text
 02-input-assets/data/*.json -text
 02-input-assets/service-data/*.json -text
